@@ -27,9 +27,9 @@ The following software is required:
 ## Hardware Installation/Wiring
 ***Arduino:***
 
-<img width="908" height="479" alt="image" src="https://github.com/user-attachments/assets/d26baeca-d3a5-47c8-bb70-40f5dc5143f8" />
+<img width="908" height="479" alt="image" src="https://github.com/user-attachments/assets/d26baeca-d3a5-47c8-bb70-40f5dc5143f8" /><br/>
   
-  
+
 ***ESP32:***
   
 Wiring diagram for XIAO ESP32C3.  If using a different ESP32 package, pins may be different.
