@@ -1,5 +1,7 @@
 # About
-Plivo SMS plugin allows you to tie SIP to your Plivo account to send status and error text and voice messages
+Plivo SMS plugin allows you to tie SIP to your Plivo account to send status and error text and voice messages.  
+
+Plivo SMS is a service that can be used by other plugins such as the Flow plugin to send messages.
 
 # Requirements
 A Plivo account is required
