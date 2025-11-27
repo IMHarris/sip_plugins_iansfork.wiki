@@ -33,7 +33,7 @@ The following software is required:
 ***ESP32:***
   
 Wiring diagram for XIAO ESP32C3.  If using a different ESP32 package, pins may be different.
-<img width="874" height="430" alt="image" src="https://github.com/user-attachments/assets/c5b1a7f3-c6e0-42a5-a384-fe0180c96048" />
+<img width="877" height="430" alt="image" src="https://github.com/user-attachments/assets/e0233fef-091b-41df-8115-fd204b812a2e" />
 
 
 # Configuration/Calibration
