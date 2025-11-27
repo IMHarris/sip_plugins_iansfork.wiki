@@ -54,9 +54,9 @@ The next step is to calibrate the controller. The sensor sends pulses as water f
   
 Once selected, the system will ensure there is no flow.  Once the plugin confirms there is no flow it will enable the "Start Calibration" button.
   
-You'll need a Container of Known Size.  Fill your container (obviously from a line that runs through the flow sensor). The UI will show you the pulse count.  I used a 2-gallon container and divided the pulse count by two.  You may want to run this exercise several times and take the average.  Once you determine the number of pulses for the volume you want to measure, enter the count into the "Sensor pulses per volume" in the appropriate box and the volume you are measuring (e.g. "gallons" or "liters") in the "Volume measure" box.
+You'll need a Container of Known Volume.  Press the "Start Calibration" button and fill your container (obviously from a line that runs through the flow sensor). The UI will show you the pulse count.  I used a 2-gallon container and divided the pulse count by two.  You may want to run this exercise several times and take the average.  Once you determine the number of pulses for the volume you want to measure, enter the count into the "Sensor pulses per volume" and the volume you are measuring (e.g. "gallons" or "liters") in the "Volume measure" box.
 
-If you messed up or you want to run again, you can always press the "Restart Calibration" button
+If you messed up or you want to run again, press the "Restart Calibration" button and the counter will reset to zero.
 <img width="390" height="129" alt="image" src="https://github.com/user-attachments/assets/8221c4a7-c14c-488a-addf-7ba9faa5aa89" />
   
 You're calibrated!!
