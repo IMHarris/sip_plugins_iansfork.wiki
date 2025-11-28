@@ -25,6 +25,7 @@ The following software is required:
   * If using ESP32: 
     * UART must be installed on Pi.  ESP32 code can be found here.
     * smbus must be installed on the Pi (sudo apt install python3-smbus)
+    * pyserial must be installed on the Pi (sudo apt install python3-serial)
 
 By default, flow.py is set up to work with UART/ESP32.  To change to Arduino/I2C, the code must be updated here:
 ```
