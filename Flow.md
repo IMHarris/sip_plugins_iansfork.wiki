@@ -23,6 +23,21 @@ The following software is required:
   * If using Arduino: I2C enabled on Pi (done in raspi-config), Arduino code can be found here.
   * If using ESP32: UART must be installed on Pi.  ESP32 code can be found here.
 
+By default, flow.py is set up to work with UART/ESP32.  To change to Arduino/I2C, the code must be updated here:
+```
+# ========================================
+# FLOW SENSOR CONFIGURATION
+# ========================================
+# Set to True for ESP32C3 (UART), False for Arduino (I2C)
+USE_UART_MODE = True
+
+# UART Configuration (for ESP32C3)
+UART_PORT = "/dev/ttyAMA0"  # Default UART on Pi. Alternative: "/dev/serial0"
+UART_BAUD = 115200
+
+# I2C Configuration (for Arduino)
+I2C_CLIENT_ADDR = 0x44
+```
 
 ## Hardware Installation/Wiring
 ***Arduino:***
