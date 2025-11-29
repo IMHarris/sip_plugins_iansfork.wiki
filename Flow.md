@@ -23,7 +23,7 @@ The following software is required:
   * If using Arduino: 
     * I2C enabled on Pi (done in raspi-config), Arduino code can be found here.
   * If using ESP32: 
-    * UART must be installed on Pi.  ESP32 code can be found here.
+    * UART must be installed on Pi (ESP32 has known issues with I2C.)  ESP32 code can be found here.
     * smbus must be installed on the Pi (sudo apt install python3-smbus)
     * pyserial must be installed on the Pi (sudo apt install python3-serial)
 
